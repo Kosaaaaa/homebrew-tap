@@ -1,25 +1,25 @@
 class Duit < Formula
   desc "A disk usage analyzer with a terminal interface, compatible with ncdu"
   homepage "https://github.com/Kosaaaaa/duit"
-  version "0.1.2"
+  version "0.2.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/Kosaaaaa/duit/releases/download/v0.1.2/duit-aarch64-apple-darwin.tar.gz"
-      sha256 "b4993e2389cb829e649880b4a559c3519710a5f7b4b4a68ed7f2bbea186a646c"
+      url "https://github.com/Kosaaaaa/duit/releases/download/v0.2.0/duit-aarch64-apple-darwin.tar.gz"
+      sha256 "c0035bda834462b92a55f94cb818ab5d6425bdff471d84be85b5693a7c4d519e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Kosaaaaa/duit/releases/download/v0.1.2/duit-x86_64-apple-darwin.tar.gz"
-      sha256 "d9be61e1df942eb6f3b4770b399d34d4a875d4b458a8fdfbc9c0a3cd49c228e4"
+      url "https://github.com/Kosaaaaa/duit/releases/download/v0.2.0/duit-x86_64-apple-darwin.tar.gz"
+      sha256 "d80e65d5a8ac76956952cb6784e0b75a6b5f11199140611e2932d72ae97b0e0e"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/Kosaaaaa/duit/releases/download/v0.1.2/duit-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "cc9b9097fe658a77cea5c7450fab9d0eb0dc0e843184e9981542ac6d0251f560"
+      url "https://github.com/Kosaaaaa/duit/releases/download/v0.2.0/duit-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "cc55a67d7a6d5b82adcfe6cdb14c14ed4b734393528bdc0ba2119c2c72eb41f5"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Kosaaaaa/duit/releases/download/v0.1.2/duit-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "3cf014046ae28f683c3de7228d80b42440f90c9a8698d7a7f601f5c4c814c8cf"
+      url "https://github.com/Kosaaaaa/duit/releases/download/v0.2.0/duit-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "f63002b52fc63f44ea390dcddcc3129c1376bc94f55d0c794ad3351fd12dfcb8"
     end
   end
   license "MIT"
